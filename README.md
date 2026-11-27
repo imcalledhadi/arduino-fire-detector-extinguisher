@@ -13,6 +13,12 @@ An autonomous **embedded fire detection and suppression system** built with **Ar
    - Engages **DC Fan Motor** (`Pin 5`) to extinguish the flame
 3. **Auto-Reset:** Automatically returns to standby once the flame is extinguished.
 
+## 🛠️ Hardware & Software Versions
+
+- **IDE / Firmware:** **Arduino IDE** (`.ino` sketch)
+- **Microcontroller:** **Arduino Nano** (`A0` analog flame sensor, Pins `4`, `5`, `6`)
+- **Schematic File:** **Circuit Diagram** (`.cddx` XML archive + `circuit.png`)
+
 ## 🔌 Circuit Schematic
 
 ![Circuit Diagram](circuit.png)
