@@ -25,10 +25,10 @@ An autonomous **embedded fire detection and suppression system** built with **Ar
 
 ## 📂 Repository Contents
 
-- `Code-Arduino_IDE/Code-Arduino_IDE.ino` — Arduino C/C++ firmware
-- `circuit.png` & `circuit.cddx` — Circuit schematic & design file
-- `media/` — Prototype photos and demo video
+- `Code-Arduino_IDE/Code-Arduino_IDE.ino` - Arduino C/C++ firmware
+- `circuit.png` & `circuit.cddx` - Circuit schematic & design file
+- `media/` - Prototype photos and demo video
 
 ## 👤 Author
 
-- **Muhammad Abdul Hadi** (`FA23-BCE-056`) — [GitHub](https://github.com/imcalledhadi) · [LinkedIn](https://www.linkedin.com/in/imcalledhadi/)
+- **Muhammad Abdul Hadi** (`FA23-BCE-056`) - [GitHub](https://github.com/imcalledhadi) · [LinkedIn](https://www.linkedin.com/in/imcalledhadi/)
